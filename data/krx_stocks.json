@@ -741,11 +741,6 @@
       "market_label": "KOSPI"
     },
     {
-      "name": "KR모터스",
-      "code": "000040",
-      "market_label": "KOSPI"
-    },
-    {
       "name": "KSS해운",
       "code": "044450",
       "market_label": "KOSPI"
@@ -2136,6 +2131,11 @@
       "market_label": "KOSPI"
     },
     {
+      "name": "넥스아이",
+      "code": "493410",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "넥스턴앤롤코리아",
       "code": "089140",
       "market_label": "KOSDAQ"
@@ -2168,11 +2168,6 @@
     {
       "name": "넥슨게임즈",
       "code": "225570",
-      "market_label": "KOSDAQ"
-    },
-    {
-      "name": "넥써쓰",
-      "code": "205500",
       "market_label": "KOSDAQ"
     },
     {
@@ -2384,6 +2379,11 @@
       "name": "다원시스",
       "code": "068240",
       "market_label": "KOSDAQ"
+    },
+    {
+      "name": "다이나맥",
+      "code": "000040",
+      "market_label": "KOSPI"
     },
     {
       "name": "다이나믹디자인",
@@ -3066,6 +3066,11 @@
       "market_label": "KOSPI"
     },
     {
+      "name": "동원파츠",
+      "code": "0162D0",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "동인기연",
       "code": "111380",
       "market_label": "KOSPI"
@@ -3458,6 +3463,11 @@
     {
       "name": "라파스",
       "code": "214260",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "래블업",
+      "code": "0147B0",
       "market_label": "KOSDAQ"
     },
     {
@@ -4241,6 +4251,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "바로팜",
+      "code": "0153R0",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "바른손이앤에이",
       "code": "035620",
       "market_label": "KOSDAQ"
@@ -4373,11 +4388,6 @@
     {
       "name": "범한퓨얼셀",
       "code": "382900",
-      "market_label": "KOSDAQ"
-    },
-    {
-      "name": "베노티앤알",
-      "code": "206400",
       "market_label": "KOSDAQ"
     },
     {
@@ -4764,11 +4774,6 @@
       "name": "사조오양",
       "code": "006090",
       "market_label": "KOSPI"
-    },
-    {
-      "name": "사토시홀딩스",
-      "code": "223310",
-      "market_label": "KOSDAQ"
     },
     {
       "name": "사피엔반도체",
@@ -5811,6 +5816,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "스퀘어텍",
+      "code": "148250",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "스타플렉스",
       "code": "115570",
       "market_label": "KOSDAQ"
@@ -5838,6 +5848,11 @@
     {
       "name": "스튜디오삼익",
       "code": "415380",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "스튜디오쏠쏠",
+      "code": "200350",
       "market_label": "KOSDAQ"
     },
     {
@@ -6011,6 +6026,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "신영스팩12호",
+      "code": "0231Y0",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "신영와코루",
       "code": "005800",
       "market_label": "KOSPI"
@@ -6074,16 +6094,6 @@
       "name": "신한알파리츠",
       "code": "293940",
       "market_label": "KOSPI"
-    },
-    {
-      "name": "신한제12호스팩",
-      "code": "474660",
-      "market_label": "KOSDAQ"
-    },
-    {
-      "name": "신한제13호스팩",
-      "code": "474930",
-      "market_label": "KOSDAQ"
     },
     {
       "name": "신한제14호스팩",
@@ -6646,6 +6656,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "아이엠스팩1호",
+      "code": "0222E0",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "아이엠티",
       "code": "451220",
       "market_label": "KOSDAQ"
@@ -6746,6 +6761,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "아인스팩씨엔에스",
+      "code": "206400",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "아주IB투자",
       "code": "027360",
       "market_label": "KOSDAQ"
@@ -6788,11 +6808,6 @@
     {
       "name": "아틀라스링크",
       "code": "297570",
-      "market_label": "KOSDAQ"
-    },
-    {
-      "name": "아티스트스튜디오",
-      "code": "200350",
       "market_label": "KOSDAQ"
     },
     {
@@ -6848,11 +6863,6 @@
     {
       "name": "알에프텍",
       "code": "061040",
-      "market_label": "KOSDAQ"
-    },
-    {
-      "name": "알엔투테크놀로지",
-      "code": "148250",
       "market_label": "KOSDAQ"
     },
     {
@@ -7341,6 +7351,11 @@
       "market_label": "KOSPI"
     },
     {
+      "name": "에이엘로봇",
+      "code": "471800",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "에이엘티",
       "code": "172670",
       "market_label": "KOSDAQ"
@@ -7483,11 +7498,6 @@
     {
       "name": "에코글로우",
       "code": "159910",
-      "market_label": "KOSDAQ"
-    },
-    {
-      "name": "에코볼트",
-      "code": "097780",
       "market_label": "KOSDAQ"
     },
     {
@@ -7821,6 +7831,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "엠비디",
+      "code": "498150",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "엠씨넥스",
       "code": "097520",
       "market_label": "KOSPI"
@@ -7903,6 +7918,11 @@
     {
       "name": "영광",
       "code": "359410",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "영광와이케이엠씨",
+      "code": "345290",
       "market_label": "KOSDAQ"
     },
     {
@@ -8151,6 +8171,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "온길 넥스트",
+      "code": "309930",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "온코닉테라퓨틱스",
       "code": "476060",
       "market_label": "KOSDAQ"
@@ -8178,6 +8203,11 @@
     {
       "name": "옴니시스템",
       "code": "057540",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "옵토닉스",
+      "code": "493260",
       "market_label": "KOSDAQ"
     },
     {
@@ -8443,6 +8473,11 @@
     {
       "name": "워트",
       "code": "396470",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "원",
+      "code": "205500",
       "market_label": "KOSDAQ"
     },
     {
@@ -8871,6 +8906,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "유캐스트",
+      "code": "0175C0",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "유티아이",
       "code": "179900",
       "market_label": "KOSDAQ"
@@ -9103,6 +9143,11 @@
     {
       "name": "이씨에스",
       "code": "067010",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "이에스티",
+      "code": "495910",
       "market_label": "KOSDAQ"
     },
     {
@@ -9856,11 +9901,6 @@
       "market_label": "KOSDAQ"
     },
     {
-      "name": "조이웍스앤코",
-      "code": "309930",
-      "market_label": "KOSDAQ"
-    },
-    {
       "name": "조일알미늄",
       "code": "018470",
       "market_label": "KOSPI"
@@ -10591,11 +10631,6 @@
       "market_label": "KOSDAQ"
     },
     {
-      "name": "코람코더원리츠",
-      "code": "417310",
-      "market_label": "KOSPI"
-    },
-    {
       "name": "코람코라이프인프라리츠",
       "code": "357120",
       "market_label": "KOSPI"
@@ -11033,6 +11068,11 @@
     {
       "name": "타이거일렉",
       "code": "219130",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "타임X AI",
+      "code": "304840",
       "market_label": "KOSDAQ"
     },
     {
@@ -12001,11 +12041,6 @@
       "market_label": "KOSDAQ"
     },
     {
-      "name": "피플바이오",
-      "code": "304840",
-      "market_label": "KOSDAQ"
-    },
-    {
       "name": "픽셀플러스",
       "code": "087600",
       "market_label": "KOSDAQ"
@@ -12041,11 +12076,6 @@
       "market_label": "KOSDAQ"
     },
     {
-      "name": "하나33호스팩",
-      "code": "475250",
-      "market_label": "KOSDAQ"
-    },
-    {
       "name": "하나34호스팩",
       "code": "484130",
       "market_label": "KOSDAQ"
@@ -12078,6 +12108,11 @@
     {
       "name": "하나머티리얼즈",
       "code": "166090",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "하나에어로",
+      "code": "271160",
       "market_label": "KOSDAQ"
     },
     {
@@ -12353,6 +12388,11 @@
     {
       "name": "한국첨단소재",
       "code": "062970",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "한국첨단솔루션",
+      "code": "223310",
       "market_label": "KOSDAQ"
     },
     {
@@ -13276,5 +13316,5 @@
       "market_label": "KOSDAQ"
     }
   ],
-  "count": 2655
+  "count": 2663
 }
