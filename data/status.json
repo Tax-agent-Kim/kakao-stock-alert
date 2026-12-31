@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:38:56.749798+09:00",
+  "updated_at": "2026-12-31T10:39:03.124911+09:00",
   "holdings": [
     {
       "id": "mt6q0zsx6ljf",
@@ -23,13 +23,13 @@
       "code": "TSLY",
       "buy_price": 40,
       "quantity": 110,
-      "current_price": 19.478599548339844,
-      "change_pct": -51.3,
+      "current_price": 19.360000610351562,
+      "change_pct": -51.6,
       "signal_type": "buy",
       "signal_label": "추가매수 25%",
       "buy_amount": 4400,
-      "eval_amount": 2142.65,
-      "profit_amount": -2257.35
+      "eval_amount": 2129.6,
+      "profit_amount": -2270.4
     }
   ],
   "watchlist": [
@@ -66,20 +66,20 @@
       "market": "overseas",
       "name": "YieldMax TSLA Option Income Str",
       "code": "TSLY",
-      "current_price": 19.478599548339844
+      "current_price": 19.360000610351562
     },
     {
       "id": "mtguou7ud536",
       "market": "overseas",
       "name": "Tesla, Inc.",
       "code": "TSLA",
-      "current_price": 389.9700012207031
+      "current_price": 387.5400085449219
     }
   ],
   "portfolio_summary": {
     "total_buy_amount": 116400,
-    "total_eval_amount": 81862.65,
-    "total_profit_amount": -34537.35,
-    "total_profit_pct": -29.67
+    "total_eval_amount": 81849.6,
+    "total_profit_amount": -34550.4,
+    "total_profit_pct": -29.68
   }
 }
