@@ -176,6 +176,11 @@
       "market_label": "KOSPI"
     },
     {
+      "name": "DK센텔리안",
+      "code": "086450",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "DL",
       "code": "000210",
       "market_label": "KOSPI"
@@ -1271,11 +1276,6 @@
       "market_label": "KOSPI"
     },
     {
-      "name": "SK증권제12호스팩",
-      "code": "473000",
-      "market_label": "KOSDAQ"
-    },
-    {
       "name": "SK증권제13호스팩",
       "code": "473950",
       "market_label": "KOSDAQ"
@@ -2336,6 +2336,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "다비오",
+      "code": "0012G0",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "다산네트웍스",
       "code": "039560",
       "market_label": "KOSDAQ"
@@ -2846,6 +2851,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "데스틴파워",
+      "code": "273940",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "데이원컴퍼니",
       "code": "373160",
       "market_label": "KOSDAQ"
@@ -2919,11 +2929,6 @@
       "name": "동국제강",
       "code": "460860",
       "market_label": "KOSPI"
-    },
-    {
-      "name": "동국제약",
-      "code": "086450",
-      "market_label": "KOSDAQ"
     },
     {
       "name": "동국홀딩스",
@@ -3866,11 +3871,6 @@
       "market_label": "KOSDAQ"
     },
     {
-      "name": "메디콕스",
-      "code": "054180",
-      "market_label": "KOSDAQ"
-    },
-    {
       "name": "메디톡스",
       "code": "086900",
       "market_label": "KOSDAQ"
@@ -3983,11 +3983,6 @@
     {
       "name": "모니터랩",
       "code": "434480",
-      "market_label": "KOSDAQ"
-    },
-    {
-      "name": "모다이노칩",
-      "code": "080420",
       "market_label": "KOSDAQ"
     },
     {
@@ -4459,6 +4454,11 @@
       "name": "부광약품",
       "code": "003000",
       "market_label": "KOSPI"
+    },
+    {
+      "name": "부광유니파마",
+      "code": "080720",
+      "market_label": "KOSDAQ"
     },
     {
       "name": "부국증권",
@@ -7726,6 +7726,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "엔키화이트햇",
+      "code": "0091L0",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "엔텔스",
       "code": "069410",
       "market_label": "KOSDAQ"
@@ -7818,6 +7823,11 @@
     {
       "name": "엠디바이스",
       "code": "226590",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "엠디에스코리아",
+      "code": "0159M0",
       "market_label": "KOSDAQ"
     },
     {
@@ -8121,7 +8131,7 @@
       "market_label": "KOSDAQ"
     },
     {
-      "name": "오아",
+      "name": "오아투엑스",
       "code": "342870",
       "market_label": "KOSDAQ"
     },
@@ -8331,6 +8341,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "우노머티리얼즈",
+      "code": "114630",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "우듬지팜",
       "code": "403490",
       "market_label": "KOSDAQ"
@@ -8388,6 +8403,11 @@
     {
       "name": "우리이앤엘하루틴",
       "code": "153490",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "우리투자제1호스팩",
+      "code": "0227D0",
       "market_label": "KOSDAQ"
     },
     {
@@ -8508,6 +8528,11 @@
     {
       "name": "원익머트리얼즈",
       "code": "104830",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "원익에이치앤엑스",
+      "code": "263700",
       "market_label": "KOSDAQ"
     },
     {
@@ -8828,11 +8853,6 @@
     {
       "name": "유아이엘",
       "code": "049520",
-      "market_label": "KOSDAQ"
-    },
-    {
-      "name": "유안타제16호스팩",
-      "code": "474490",
       "market_label": "KOSDAQ"
     },
     {
@@ -9386,6 +9406,11 @@
       "market_label": "KOSDAQ"
     },
     {
+      "name": "인터엑스",
+      "code": "480200",
+      "market_label": "KOSDAQ"
+    },
+    {
       "name": "인터엠",
       "code": "017250",
       "market_label": "KOSDAQ"
@@ -9648,6 +9673,11 @@
     {
       "name": "제노코",
       "code": "361390",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "제논",
+      "code": "0158J0",
       "market_label": "KOSDAQ"
     },
     {
@@ -9958,6 +9988,11 @@
     {
       "name": "중앙에너비스",
       "code": "000440",
+      "market_label": "KOSDAQ"
+    },
+    {
+      "name": "중앙오션",
+      "code": "054180",
       "market_label": "KOSDAQ"
     },
     {
@@ -10363,11 +10398,6 @@
     {
       "name": "케스피온",
       "code": "079190",
-      "market_label": "KOSDAQ"
-    },
-    {
-      "name": "케어랩스",
-      "code": "263700",
       "market_label": "KOSDAQ"
     },
     {
@@ -11771,11 +11801,6 @@
       "market_label": "KOSDAQ"
     },
     {
-      "name": "폴라리스우노",
-      "code": "114630",
-      "market_label": "KOSDAQ"
-    },
-    {
       "name": "폴레드",
       "code": "487580",
       "market_label": "KOSDAQ"
@@ -12299,11 +12324,6 @@
       "name": "한국앤컴퍼니",
       "code": "000240",
       "market_label": "KOSPI"
-    },
-    {
-      "name": "한국유니온제약",
-      "code": "080720",
-      "market_label": "KOSDAQ"
     },
     {
       "name": "한국자산신탁",
@@ -13316,5 +13336,5 @@
       "market_label": "KOSDAQ"
     }
   ],
-  "count": 2663
+  "count": 2667
 }
